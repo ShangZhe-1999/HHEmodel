@@ -1,1 +1,1 @@
-This file shows the electric energies of all structures and OER intermediates.
+This file shows the electronic energies of all structures and OER intermediates.
